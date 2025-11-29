@@ -1,50 +1,54 @@
-# Welcome to your Expo app 👋
+FastCook — App de Receitas Rápidas
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+FastCook é um aplicativo mobile criado em React Native + Expo que permite cadastrar, editar, excluir e visualizar receitas rápidas.
+Foi desenvolvido seguindo rigorosamente os requisitos solicitados no PDF da avaliação, utilizando:
 
-## Get started
+CRUD completo
 
-1. Install dependencies
+FlatList
 
-   ```bash
-   npm install
-   ```
+Formulário com Picker, Slider e Switch
 
-2. Start the app
+Modal
 
-   ```bash
-   npx expo start
-   ```
+AsyncStorage
 
-In the output, you'll find options to open the app in a
+Navegação entre telas
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Organização modular (screens, components e storage)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+📱 Funcionalidades
 
-## Get a fresh project
+✔ Criar receitas
+✔ Editar receitas
+✔ Excluir receitas
+✔ Listar todas as receitas
+✔ Marcar/desmarcar como favorita
+✔ Ajustar tempo de preparo com Slider
+✔ Selecionar categoria com Picker
+✔ Usar Switch para marcar “Favorita”
+✔ Exibir modal de confirmação
+✔ Persistência com AsyncStorage
+✔ Tela de estatísticas (total, favoritas, tempo somado)
 
-When you're ready, run:
+🧩 Tecnologias utilizadas
 
-```bash
-npm run reset-project
-```
+React Native
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Expo
 
-## Learn more
+React Navigation (Stack)
 
-To learn more about developing your project with Expo, look at the following resources:
+AsyncStorage
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Picker
 
-## Join the community
+Slider
 
-Join our community of developers creating universal apps.
+Switch
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Modal
+
+useState / useEffect
+
+FlatList
